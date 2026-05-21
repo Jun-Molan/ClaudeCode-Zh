@@ -1,0 +1,21 @@
+{
+  "name": "claude-code-hooks-zh",
+  "version": "1.0.0",
+  "description": "Claude Code 生产级钩子脚本 — 安全防护、自动化、通知等功能（中文汉化版）",
+  "scripts": {
+    "test": "node --test hook-scripts/tests/**/*.test.js"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "hooks",
+    "safety",
+    "security",
+    "chinese",
+    "中文"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
